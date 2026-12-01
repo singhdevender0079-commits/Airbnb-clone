@@ -82,6 +82,8 @@ app.use((req, res, next) => {
     next();
 });
 
+
+
 // app.get("/demouser",async (req,res)=>{
 // let fakeuser=new User({
 //     email:"abc@gmail.com",
@@ -91,6 +93,11 @@ app.use((req, res, next) => {
 // res.send(registerdUser);
 // });
 //! Routs
+app.get("/",(req,res)=>{
+    res.render("/listings");
+})
+
+
 app.use("/listings", listingsRouter);
 app.use("/listings/:id/reviews", reviewsRouter);
 app.use("/",userRouter);
