@@ -65,9 +65,7 @@ const sessionOptions={
     httpOnly: true
     },
 };
-app.get("/",(req,res)=>{
-    res.send("Jai peeran di");
-});
+
 app.use(session(sessionOptions));
 app.use(flash());
 app.use(passport.initialize());
